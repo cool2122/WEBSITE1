@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INVINSIBLE PRINCE | Premium Gaming Panels</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#050507',
+                            card: '#0F0F16',
+                            purple: '#7C3AED',
+                            gold: '#FFD700',
+                            accent: '#FF0055'
+                        }
+                    },
+                    fontFamily: {
+                        gaming: ['Orbitron', 'sans-serif'],
+                        body: ['Rajdhani', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to bottom, rgba(5,5,7,0.8), rgba(5,5,7,1)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')",
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-white font-body overflow-x-hidden selection:bg-brand-purple selection:text-white">
+
+    <nav class="fixed w-full z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i class="fa-solid fa-crown text-3xl text-brand-gold"></i>
+                    <span class="font-gaming text-xl font-bold tracking-wider">INVINSIBLE <span class="text-brand-purple">PRINCE</span></span>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-brand-gold transition-colors px-3 py-2 font-medium text-lg">Home</a>
+                        <a href="#features" class="hover:text-brand-gold transition-colors px-3 py-2 font-medium text-lg">Features</a>
+                        <a href="#products" class="hover:text-brand-gold transition-colors px-3 py-2 font-medium text-lg">Panels</a>
+                        <a href="#status" class="hover:text-brand-gold transition-colors px-3 py-2 font-medium text-lg">Status</a>
+                        <a href="#contact" class="bg-brand-purple hover:bg-brand-accent transition-colors px-6 py-2 rounded-full font-bold font-gaming text-sm skew-x-[-10deg]">
+                            <span class="skew-x-[10deg] inline-block">BUY NOW</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-white/10">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#products" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Panels</a>
+                <a href="#status" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Status</a>
+                <a href="#contact" class="text-brand-gold block px-3 py-2 rounded-md text-base font-bold">Contact Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 bg-hero-pattern bg-cover bg-center bg-no-repeat bg-fixed">
+        <div class="absolute inset-0 bg-brand-dark/60"></div>
+        <div class="absolute inset-0 bg-grid"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <div class="inline-block mb-4 px-4 py-1 border border-brand-gold/30 rounded-full bg-brand-gold/10 backdrop-blur-sm">
+                <span class="text-brand-gold font-bold tracking-widest text-sm"><i class="fa-solid fa-star text-xs mr-2"></i> #1 TRUSTED PANEL SELLER</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-gaming font-black mb-6 leading-tight">
+                RULE THE <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-accent text-glow">BATTLEGROUND</span>
+            </h1>
+            <p class="text-gray-300 text-xl md:text-2xl mb-10 max-w-2xl mx-auto">
+                Get the ultimate competitive edge with <span class="text-brand-gold font-bold">Invinsible Prince</span>. Premium FF panels, instant delivery, and 24/7 support.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#products" class="group relative px-8 py-4 bg-brand-gold text-black font-gaming font-bold text-lg rounded-sm overflow-hidden transition-all hover:scale-105">
+                    <div class="absolute inset-0 w-full h-full bg-white/20 group-hover:translate-x-full transition-transform duration-500 skew-x-12 -ml-4"></div>
+                    GET PANEL ACCESS <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+                <a href="#features" class="px-8 py-4 border border-white/20 bg-white/5 backdrop-blur-sm hover:bg-white/10 font-gaming font-bold text-lg rounded-sm transition-all hover:scale-105">
+                    VIEW FEATURES
+                </a>
+            </div>
+
+            <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/10 pt-8">
+                <div class="text-center">
+                    <h3 class="text-3xl font-gaming font-bold text-white">5K+</h3>
+                    <p class="text-gray-400 text-sm uppercase tracking-wider">Active Users</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-3xl font-gaming font-bold text-brand-purple">24/7</h3>
+                    <p class="text-gray-400 text-sm uppercase tracking-wider">Support</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-3xl font-gaming font-bold text-brand-accent">100%</h3>
+                    <p class="text-gray-400 text-sm uppercase tracking-wider">Uptime</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-3xl font-gaming font-bold text-brand-gold">4.9</h3>
+                    <p class="text-gray-400 text-sm uppercase tracking-wider">Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 bg-brand-dark relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-purple/20 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-accent/10 rounded-full blur-[100px]"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-gaming font-bold mb-4">WHY CHOOSE <span class="text-brand-gold">PRINCE?</span></h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-brand-purple to-brand-accent mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-brand-card p-8 rounded-xl border border-white/5 hover:border-brand-purple/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-brand-purple/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-purple/20 transition-colors">
+                        <i class="fa-solid fa-shield-halved text-3xl text-brand-purple"></i>
+                    </div>
+                    <h3 class="text-2xl font-gaming font-bold mb-4">Fully Secure <i class="fa-solid fa-check text-green-500 ml-2 text-lg align-middle"></i></h3>
+                    <p class="text-gray-400">Our panels are built with advanced security protocols to ensure your accounts stay safe. Anti-ban technology included.</p>
+                </div>
+
+                <div class="bg-brand-card p-8 rounded-xl border border-white/5 hover:border-brand-gold/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-brand-gold/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-gold/20 transition-colors">
+                        <i class="fa-solid fa-bolt text-3xl text-brand-gold"></i>
+                    </div>
+                    <h3 class="text-2xl font-gaming font-bold mb-4">Instant Access</h3>
+                    <p class="text-gray-400">Automated delivery system. Receive your login credentials instantly via email after purchase completion.</p>
+                </div>
+
+                <div class="bg-brand-card p-8 rounded-xl border border-white/5 hover:border-brand-accent/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-brand-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-accent/20 transition-colors">
+                        <i class="fa-solid fa-headset text-3xl text-brand-accent"></i>
+                    </div>
+                    <h3 class="text-2xl font-gaming font-bold mb-4">VIP Support</h3>
+                    <p class="text-gray-400">We are available on our official Discord to assist with setup and queries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-20 bg-[#0A0A0E]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-purple font-bold tracking-widest uppercase mb-2 block">Premium Store</span>
+                <h2 class="text-3xl md:text-5xl font-gaming font-bold mb-4">CHOOSE YOUR <span class="text-white">POWER</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Select the plan that suits your gameplay needs. From casual boosting to professional domination.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                
+                <div class="bg-brand-card rounded-2xl p-8 border border-white/10 card-hover relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fa-solid fa-chess-pawn text-8xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-gaming font-bold text-gray-300 mb-2">BRONZE PANEL</h3>
+                    <p class="text-gray-500 text-sm mb-6">For Casual Players</p>
+                    <div class="text-4xl font-bold mb-6 text-white">₹99 <span class="text-lg text-gray-500 font-normal">/month</span></div>
+                    
+                    <ul class="space-y-4 mb-8 text-gray-300">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-3"></i> Aim Assist Basic</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-3"></i> Recoil Control</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-3"></i> PC / Windows Only</li>
+                        <li class="flex items-center"><i class="fa-solid fa-xmark text-red-500 mr-3"></i> No Support</li>
+                    </ul>
+                    
+                    <button onclick="openPurchaseModal('Bronze Panel', '₹99')" class="w-full py-3 border border-gray-600 rounded-lg font-bold hover:bg-gray-800 transition-colors">PURCHASE NOW</button>
+                </div>
+
+                <div class="bg-gradient-to-b from-brand-card to-[#1a1a2e] rounded-2xl p-8 border-2 border-brand-gold card-hover relative transform md:-translate-y-8 shadow-2xl shadow-brand-gold/10">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 bg-brand-gold text-black font-bold px-4 py-1 rounded-b-lg text-sm">MOST POPULAR</div>
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fa-solid fa-crown text-8xl text-brand-gold"></i>
+                    </div>
+                    <h3 class="text-3xl font-gaming font-bold text-brand-gold mb-2 gold-glow">PRINCE VIP</h3>
+                    <p class="text-gray-400 text-sm mb-6">The Ultimate Experience</p>
+                    <div class="text-5xl font-bold mb-6 text-white">₹999 <span class="text-lg text-gray-500 font-normal">/month</span></div>
+                    
+                    <ul class="space-y-4 mb-8 text-gray-200">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-gold mr-3"></i> <strong>Full Aimbot</strong> (Head/Neck)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-gold mr-3"></i> ESP Visuals (Names/Health)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-gold mr-3"></i> Invisible Config</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-gold mr-3"></i> Windows 10/11 Support</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-gold mr-3"></i> 24/7 Priority Support</li>
+                    </ul>
+                    
+                    <button onclick="openPurchaseModal('Prince VIP Panel', '₹999')" class="w-full py-4 bg-brand-gold hover:bg-yellow-400 text-black font-bold rounded-lg transition-colors font-gaming text-lg shadow-lg shadow-brand-gold/20">GET ACCESS NOW</button>
+                </div>
+
+                <div class="bg-brand-card rounded-2xl p-8 border border-white/10 card-hover relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fa-solid fa-users text-8xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-gaming font-bold text-brand-purple mb-2">RESELLER</h3>
+                    <p class="text-gray-500 text-sm mb-6">Start Your Business</p>
+                    <div class="text-4xl font-bold mb-6 text-white">₹2,000 <span class="text-lg text-gray-500 font-normal">/startup</span></div>
+                    
+                    <ul class="space-y-4 mb-8 text-gray-300">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-purple mr-3"></i> Admin Dashboard</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-purple mr-3"></i> Generate PC Keys</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-purple mr-3"></i> Manage Users</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-purple mr-3"></i> Custom Branding</li>
+                    </ul>
+                    
+                    <button onclick="openPurchaseModal('Reseller Panel', '₹2,000')" class="w-full py-3 border border-brand-purple/50 text-brand-purple rounded-lg font-bold hover:bg-brand-purple hover:text-white transition-colors">BECOME RESELLER</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="status" class="py-20 bg-brand-dark relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-gaming font-bold mb-8">LIVE SERVER <span class="text-brand-accent">STATUS</span></h2>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between bg-white/5 p-4 rounded-lg border-l-4 border-green-500">
+                            <span class="font-bold flex items-center"><i class="fa-brands fa-windows mr-3 text-xl"></i> PC Main Server</span>
+                            <span class="text-green-500 font-bold text-sm tracking-wider flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span> ONLINE</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-white/5 p-4 rounded-lg border-l-4 border-green-500">
+                            <span class="font-bold flex items-center"><i class="fa-solid fa-server mr-3 text-xl"></i> PC Backup Server</span>
+                            <span class="text-green-500 font-bold text-sm tracking-wider flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span> ONLINE</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-white/5 p-4 rounded-lg border-l-4 border-green-500">
+                            <span class="font-bold flex items-center"><i class="fa-brands fa-apple mr-3 text-xl"></i> iOS Server</span>
+                            <span class="text-green-500 font-bold text-sm tracking-wider flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span> ONLINE</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-white/5 p-4 rounded-lg border-l-4 border-yellow-500">
+                            <span class="font-bold flex items-center"><i class="fa-solid fa-key mr-3 text-xl"></i> Key System</span>
+                            <span class="text-yellow-500 font-bold text-sm tracking-wider flex items-center"><span class="w-2 h-2 bg-yellow-500 rounded-full mr-2"></span> MAINTENANCE</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-6 bg-brand-purple/10 rounded-xl border border-brand-purple/30">
+                        <h4 class="text-brand-purple font-bold mb-2"><i class="fa-solid fa-bell mr-2"></i> Update v2.4 Released</h4>
+                        <p class="text-sm text-gray-400">New features added for the Prince VIP panel. Auto-aim improved by 20%. Please re-download the loader.</p>
+                    </div>
+                </div>
+
+                <div class="relative h-80 rounded-2xl overflow-hidden border border-white/10 group">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark to-transparent z-10"></div>
+                     <div class="absolute inset-0 flex items-center justify-center bg-[#1a1a24]">
+                        <i class="fa-solid fa-gamepad text-6xl text-white/10"></i>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 z-20">
+                        <h3 class="text-2xl font-bold mb-2">See It In Action</h3>
+                        <p class="text-gray-400 mb-4">Watch our gameplay showcase using the Prince Panel.</p>
+                        <button class="flex items-center text-brand-gold hover:text-white transition-colors">
+                            <i class="fa-solid fa-play-circle text-4xl mr-3"></i>
+                            <span class="font-bold tracking-wider">WATCH DEMO</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#050507] border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="fa-solid fa-crown text-2xl text-brand-gold"></i>
+                        <span class="font-gaming text-xl font-bold">INVINSIBLE <span class="text-brand-purple">PRINCE</span></span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm">The #1 provider of Free Fire panels and gaming tools. Join thousands of satisfied customers dominating the game today.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#home" class="hover:text-brand-gold transition-colors">Home</a></li>
+                        <li><a href="#products" class="hover:text-brand-gold transition-colors">Products</a></li>
+                        <li><a href="#contact" class="hover:text-brand-gold transition-colors">Support</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://discord.gg/X3nwdMHzfJ" target="_blank" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-purple hover:text-white transition-colors">
+                            <i class="fa-brands fa-discord"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-blue-500 hover:text-white transition-colors">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-red-500 hover:text-white transition-colors">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Invinsible Prince Panels. All Rights Reserved.</p>
+                <p class="mt-2 text-xs opacity-50">This website is for educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="purchaseModal" class="modal fixed inset-0 z-[100] flex items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closePurchaseModal()"></div>
+        <div class="bg-brand-card w-full max-w-md p-8 rounded-2xl border border-white/10 relative z-10 shadow-2xl shadow-brand-purple/20 transform transition-all scale-100">
+            <button onclick="closePurchaseModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            
+            <div class="text-center mb-6">
+                <div class="w-16 h-16 bg-brand-gold/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-solid fa-cart-shopping text-2xl text-brand-gold"></i>
+                </div>
+                <h3 class="text-2xl font-gaming font-bold text-white">Checkout</h3>
+                <p class="text-gray-400 text-sm mt-1">You are purchasing: <span id="modalProductName" class="text-brand-gold font-bold"></span></p>
+            </div>
+
+            <div class="bg-white/5 p-4 rounded-lg mb-6 flex justify-between items-center border border-white/5">
+                <span class="text-gray-300">Total Price:</span>
+                <span id="modalProductPrice" class="text-2xl font-bold text-white"></span>
+            </div>
+
+            <div class="space-y-3 mb-6">
+                <label class="block text-xs text-gray-500 uppercase tracking-wide font-bold">Select Payment Method</label>
+                <button class="w-full flex items-center justify-between p-3 rounded-lg border border-white/10 bg-black/20 hover:border-brand-purple hover:bg-brand-purple/10 transition-all group">
+                    <div class="flex items-center">
+                        <i class="fa-brands fa-google-pay text-xl mr-3"></i>
+                        <span class="font-medium">Google Pay / UPI</span>
+                    </div>
+                    <div class="w-4 h-4 rounded-full border border-gray-500 group-hover:border-brand-purple"></div>
+                </button>
+                <button class="w-full flex items-center justify-between p-3 rounded-lg border border-white/10 bg-black/20 hover:border-brand-purple hover:bg-brand-purple/10 transition-all group">
+                    <div class="flex items-center">
+                        <i class="fa-brands fa-bitcoin text-xl mr-3"></i>
+                        <span class="font-medium">Crypto (USDT)</span>
+                    </div>
+                    <div class="w-4 h-4 rounded-full border border-gray-500 group-hover:border-brand-purple"></div>
+                </button>
+            </div>
+
+            <button onclick="processPayment()" class="w-full py-4 bg-brand-purple hover:bg-brand-accent text-white font-bold rounded-lg transition-colors flex items-center justify-center gap-2">
+                <span>COMPLETE PURCHASE</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            
+            <p class="text-center text-xs text-gray-600 mt-4"><i class="fa-solid fa-lock mr-1"></i> 256-bit Secured SSL Transaction</p>
+        </div>
+    </div>
+
+    <div id="notification" class="fixed top-24 right-4 z-[110] transform translate-x-full transition-transform duration-300">
+        <div class="bg-brand-card border-l-4 border-green-500 p-4 rounded shadow-2xl flex items-center gap-4 min-w-[300px]">
+            <div class="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center text-green-500">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <div>
+                <h4 class="font-bold text-white">Order Initiated</h4>
+                <p class="text-sm text-gray-400">Redirecting to payment gateway...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
